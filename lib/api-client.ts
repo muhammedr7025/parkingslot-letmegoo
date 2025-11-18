@@ -10,7 +10,7 @@ export async function fetchNearby({
   radius_km?: number;
   limit?: number;
 }) {
-  const url = `http://localhost:6001/api/parking/public/nearby?latitude=${latitude}&longitude=${longitude}&radius_km=${radius_km}&limit=${limit}`;
+  const url = `https://api.letmegoo.com/api/parking/public/nearby?latitude=${latitude}&longitude=${longitude}&radius_km=${radius_km}&limit=${limit}`;
   const res = await fetch(url, {
     headers: { accept: 'application/json' },
   });
